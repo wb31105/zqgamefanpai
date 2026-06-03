@@ -1,0 +1,44 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #f0f2f5;
+  --card-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', sans-serif;
+  min-height: 100vh;
+  color: #333;
+  line-height: 1.5;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 10% 20%, rgba(255, 182, 193, 0.3) 0%, transparent 50%),
+    radial-gradient(circle at 90% 10%, rgba(173, 216, 230, 0.3) 0%, transparent 50%),
+    radial-gradient(circle at 80% 90%, rgba(221, 160, 221, 0.3) 0%, transparent 50%),
+    radial-gradient(circle at 20% 80%, rgba(255, 255, 224, 0.3) 0%, transparent 50%),
+    linear-gradient(135deg, #e8eaf6 0%, #f3e5f5 50%, #fce4ec 100%);
+  background-attachment: fixed;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}

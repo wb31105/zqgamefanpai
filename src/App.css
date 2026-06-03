@@ -1,0 +1,39 @@
+.app {
+  min-height: 100vh;
+  transition: background 0.5s ease;
+}
+
+.app--select {
+  background: transparent;
+}
+
+.app--game {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 16px;
+  max-width: 700px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.app--game::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: inherit;
+  opacity: 0.92;
+  z-index: 0;
+}
+
+.app--game > * {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 600px) {
+  .app--game {
+    padding: 8px;
+  }
+}
